@@ -29,7 +29,7 @@ sections:
   
   - title: "Software Tools"
     links:
-      - name: "PlotTxrd"
+      - name: "XRDPlotter Suite"
         url: "/PlotTxrd.html"
       - name: "TEMpcPlot"
         url: "https://prestipino.github.io/TEMpcPlot/"
