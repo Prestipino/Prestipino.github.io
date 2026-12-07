@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "suite_version": "0.4.2.Beta",
+  "published": "2026-12-07",
+  "download_page": "https://prestipino.github.io/PlotTxrd.html",
+  "release_notes": [
+    "PXRDPlotter: improved peak fitting and COD Explorer support",
+    "PlotTxrd: temperature extraction fixes",
+    "pcrEditor: syntax highlighting updates"
+  ],
+  "apps": {
+    "PXRDPlotter": "1.2.2.beta",
+    "PlotTxrd": "0.1.0.beta",
+    "pcrEditor": "0.0.5.alpha"
+  },
+  "packages": {
+    "win32": {
+      "url": "https://github.com/prestipino/.../releases/download/v0.2.6/XRDPlotter-win64.zip",
+      "sha256": ""
+    },
+    "darwin": {
+      "url": "https://github.com/prestipino/.../releases/download/v0.2.6/XRDPlotter-mac.zip",
+      "sha256": ""
+    }
+  }
+}
