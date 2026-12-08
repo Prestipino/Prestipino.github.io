@@ -15,7 +15,7 @@
   },
   "packages": {
     "win32": {
-      "url": "https://github.com/prestipino/.../releases/download/v0.2.6/XRDPlotter-win64.zip",
+      "url": "https://sdrive.cnrs.fr/s/nnqyLHiozL5nxYJ",
       "sha256": ""
     },
     "darwin": {
